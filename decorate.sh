@@ -1,6 +1,6 @@
 #!/bin/bash
 start_date="2016-01-01"
-end_date="2026-05-08"
+end_date="2026-07-13"
 
 current="$start_date"
 while [[ "$current" < "$end_date" ]]; do
